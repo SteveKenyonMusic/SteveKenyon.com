@@ -76,13 +76,22 @@ const IndexPage = () => {
                 he is also a member. He has had pieces commissioned by
                 Synchronicity, The Triton Brass Quintet, The International
                 Double Reed Society and NJCU. Some of his work is published by
-                3-2 Music. He was awarded a Downbeat magazine jazz composition
+                3-2 Music
+                <a
+                  href="https://ascendamusic.com/woodwinds/#kenyon"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className={indexStyles.about_link}
+                >
+                  and Ascenda Music
+                </a>
+                . He was awarded a Downbeat magazine jazz composition
                 award as a student.
               </p>
               <p
                 className={`${indexStyles.about_text} ${indexStyles.u_margin_bottom_medium}`}
               >
-                Currently playing woodwinds at Sunset Boulevard, he can be heard on
+                Currently playing woodwinds at The Fantasticks on Broadway, he can be heard on
                 dozens of Broadway albums. Other recordings: his own Fidel’s
                 Nightmare, and albums with Audra McDonald, NewYorkestra, Maria
                 Schneider, Gil Evans Project, Barbara Cook, Gotham Jazz
@@ -323,6 +332,16 @@ const IndexPage = () => {
                     rel="noopener noreferrer"
                   >
                     Not Abuela
+                  </a>
+                </li>
+                <li className={indexStyles.compositions_li}>
+                  <a
+                    className={indexStyles.compositions_a}
+                    href="https://youtu.be/eVl0iV5CxIs"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    Big Yellow Taxi (Joni Mitchell, arr. Kenyon)
                   </a>
                 </li>
                 <li className={indexStyles.compositions_li}>
